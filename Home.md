@@ -1,11 +1,7 @@
 Welcome to the thoipapy wiki!
 
-### Dependencies thoipapy standalone predictor
-NCBI BLAST
-biopython 
+### Dependencies for thoipapy standalone predictor
+biopython
+pytoxr (auto-installed via pip)
+freecontact
 phobius (which requires perl)
-
-### Dependencies thoipapy full module
-PyToxR package of Mark Teese
-
-https://github.com/teese/pytoxr
