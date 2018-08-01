@@ -1,4 +1,4 @@
-Using python3 on linux, (with the right dependencies), you can run the standalone predictor as follows:
+Using python3 on linux you can run the standalone predictor as follows:
 
     from thoipapy.thoipa import get_md5_checksum, run_THOIPA_prediction
     from thoipapy.utils import make_sure_path_exists
@@ -10,3 +10,5 @@ Using python3 on linux, (with the right dependencies), you can run the standalon
     make_sure_path_exists(out_dir)
     md5 = get_md5_checksum(TMD_seq, full_seq)
     run_THOIPA_prediction(protein_name, md5, TMD_seq, full_seq, out_dir)
+
+See notes below for info on dependencies and installation.
