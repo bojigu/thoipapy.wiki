@@ -1,0 +1,26 @@
+### Install Perl Image
+ * FROM perl:5.20
+
+### Install Perl Image
+ * FROM python:3.6-slim
+
+### Install necessary dependencies
+ * RUN apt-get update && apt-get install -y --no-install-recommends tk-dev && rm -r /var/lib/apt/lists/*
+ * RUN apt-get update \
+    && apt-get --yes --no-install-recommends install \
+        python3 python3-dev \
+        python3-pip python3-venv python3-wheel python3-setuptools \
+        build-essential \
+        graphviz git \
+    && rm -rf /var/lib/apt/lists/*
+### Install freecontact
+ * RUN apt-get update && apt-get install -y --no-install-recommends freecontact && rm -r /var/lib/apt/lists/*
+
+### Install python dependencies for thoipapy
+ * RUN pip install -r requirements.txt
+
+### Install thoipapy module using pip
+ * RUN pip install --index-url https://test.pypi.org/simple/ thoipapy
+
+### Run the thoipapy standalone application
+ * CMD python -W ignore app.py -i input.txt -f ./
