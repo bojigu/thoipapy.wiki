@@ -1,20 +1,20 @@
 ![THOIPApy logo](https://github.com/insert/your/logo/link.png)
 
-**THOIPA standalone input file**
+**Preparing input files**
 * [[Creating input file]]
 
-**THOIPA Standalone Installation using Docker**
+**Standalone predictions via Docker**
 * [[Installing Docker]]
 * [[Downloading File]]
 * [[Running example]]
 
-**THOIPA Standalone Installation on Linux**
+**Standalone predictions on linux**
 * [[Dependencies]]
 * [[Installing python]]
 * [[Downloading THOIPApy]]
 * [[Installing THOIPApy]]
 * [[Running example]]
 
-**THOIPA Full Installation**
+**Training your own predictor**
 * [[Create a settings file]]
 * [[Add data locations]]
