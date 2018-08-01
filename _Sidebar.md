@@ -11,8 +11,6 @@
 **THOIPA Standalone Installation on Linux**
 * [[Dependencies]]
 * [[Installing python]]
-* [[Updating python]]
-* [[Setup file directories]]
 * [[Downloading THOIPApy]]
 * [[Installing THOIPApy]]
 * [[Running example]]
