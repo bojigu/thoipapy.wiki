@@ -1,4 +1,4 @@
-![THOIPApy logo](https://github.com/insert/your/logo/link.png)
+![THOIPApy logo](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/THOIPApy_logo.png)
 
 **Preparing input files**
 * [[THOIPA input]]
