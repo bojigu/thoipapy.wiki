@@ -2,6 +2,7 @@
 
 **Preparing input files**
 * [[Creating input file]]
+* [[The pythonic way]]
 
 **Standalone predictions via Docker**
 * [[What is Docker?]]
