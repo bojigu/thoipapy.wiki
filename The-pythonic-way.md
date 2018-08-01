@@ -13,4 +13,7 @@ Using python3:
 
 See notes below for linux [[Dependencies]] and installation instructions.
 
-If you're not a programmer yet: grab [a book](https://www.amazon.com/Head-First-Python-Brain-Friendly-Guide/dp/1449382673),  start a [MOOC](https://www.udemy.com/python-for-data-science-and-machine-learning-bootcamp/), and learn python.
+If you've never coded before:
+* grab [a book](https://www.amazon.com/Head-First-Python-Brain-Friendly-Guide/dp/1449382673)
+* watch a [MOOC](https://www.udemy.com/python-for-data-science-and-machine-learning-bootcamp/), and
+* learn python.
