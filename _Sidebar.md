@@ -4,6 +4,7 @@
 * [[Creating input file]]
 
 **Standalone predictions via Docker**
+* [[What is Docker?]]
 * [[Installing Docker]]
 * [[Downloading File]]
 * [[Running example]]
