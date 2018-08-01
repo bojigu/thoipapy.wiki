@@ -1,7 +1,7 @@
 ![THOIPApy logo](https://github.com/insert/your/logo/link.png)
 
 **Preparing input files**
-* [[Creating input file]]
+* [[THOIPA input]]
 * [[The pythonic way]]
 
 **Standalone predictions via Docker**
