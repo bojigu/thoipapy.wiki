@@ -1,4 +1,5 @@
-* With Docker you can run a small, minimal version of linux on any operating system (even Windows :))
+* With Docker you can run a small, minimal version of linux on any operating system. 
+* This means you can run the THOIPApy predictor on Windows. For linux, it saves you a lot of installation steps and prevents compatibility problems.
 * what do I have to do?
   * install Docker on your machine
   * download a Docker script that we have prepared
