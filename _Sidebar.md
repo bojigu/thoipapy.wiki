@@ -7,7 +7,8 @@
 **Standalone predictions via Docker**
 * [[What is Docker?]]
 * [[Installing Docker]]
-* [[Setup THOIPA Docker script]]
+* [[get Docker script]]
+* [[add input files]]
 * [[Run via Docker]]
 
 **Standalone predictions on linux**
