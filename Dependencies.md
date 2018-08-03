@@ -10,8 +10,8 @@
 
 ### Python dependencies
 * `pip install thoipapy` should install the necessary python dependencies
-* standard scientific packages : numpy, scipy, scikit-learn, biopython, pandas, matplotlib, seaborn
-* packages of Mark Teese : korbinian, pytoxr, weighslide
+* required scientific packages : numpy, scipy, scikit-learn, biopython, pandas, matplotlib, seaborn
+* required packages of Mark Teese : korbinian, pytoxr, weighslide
 
 ### External software dependencies
 * freecontact
