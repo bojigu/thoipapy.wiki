@@ -1,8 +1,9 @@
 ![THOIPApy logo](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/THOIPApy_logo.png)
 
-**[[Preparing input files]]**
+**[[THOIPA standalone basics]]**
 * [[THOIPA input]]
 * [[Direct python method]]
+* [[Interpreting THOIPA output]]
 
 **[[Standalone predictions via Docker]]**
 * [[What is Docker?]]
