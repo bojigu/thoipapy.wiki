@@ -2,7 +2,7 @@
 
 **[[Preparing input files]]**
 * [[THOIPA input]]
-* [[The pythonic way]]
+* [[Direct python method]]
 
 **Standalone predictions via Docker**
 * [[What is Docker?]]
