@@ -1,7 +1,5 @@
 Welcome to the thoipapy wiki!
 
-![THOIPApy logo](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/THOIPApy_logo.png)
-
 **Preparing input files**
 * [[THOIPA input]]
 * [[The pythonic way]]
