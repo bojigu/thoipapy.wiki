@@ -42,7 +42,8 @@ Copy all output files to computer.
 
 For example, if the CONTAINER ID is 1204803a81c8:
 
-`docker cp 1204803a81c8:/app/bnip3/ ./output/`
+`docker cp 1204803a81c8:/app/output/ ./`
 
 ### Alternatively, copy the individual THOIPA output files to computer
-`docker cp 1204803a81c8:/app/output/bnip3/THOIPA_out.xlsx ./output/THOIPA_out.xlsx`
+`docker cp 1204803a81c8:/app/output/bnip3/THOIPA_out.xlsx ./output/THOIPA_out.xlsx`  
+'bnip3' is the 'name' given in the 00_test_protein.txt in the input folder, users should give the proper name here.
