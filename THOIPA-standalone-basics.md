@@ -1,2 +1,4 @@
+* [[What is THOIPA?]]
 * [[THOIPA input]]
-* [[The pythonic way]]
+* [[Direct python method]]
+* [[Interpreting THOIPA output]]
