@@ -1,22 +1,26 @@
-### Open appropriate command-line terminal
-
-* in Windows
-  * start menu, Docker Quickstart Terminal
-  * the terminal looks like this:
-
-![run docker1](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker1.png)  
-* in Linux
-  * use a regular terminal
-
 ### RECOMMENDED : follow steps in Docker "getting started"
 https://docs.docker.com/get-started/
 
+### Open appropriate command-line terminal
+
+* in Linux
+  * use a regular terminal. Docker commands usually require root access.
+* in Win10 pro or Win10 enterprise or above
+  * open a command line terminal with admin rights
+    * type `cmd` or `powershell` in the windows search box
+    * right-click and "Run as administrator"
+* in other versions of Windows that use Docker-Toolbox
+  * search for the Docker Quickstart Terminal program in the program list or using search bar
+  * right-click and "Run as administrator"
+  * the terminal looks like this:
+
+![run docker1](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker1.png)  
 
 ### Navigate to the docker_thoipapy directory where thoipapy docker is, e.g:
-* in Windows
-  * `cd /Where/docker_thoipapy/folder/is`
 * in Linux
-  * `cd C:\Users\yourusername\projects\thoipa\docker_thoipa`
+  * `cd /Where/docker_thoipapy/folder/is`
+* in Windows
+  * `C: & cd C:\Users\yourusername\projects\thoipa\docker_thoipa`
 
 ### Download dependencies and build image
 `docker build -t thoipa .`
