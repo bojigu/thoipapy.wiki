@@ -9,8 +9,8 @@
 **[[Standalone predictions via Docker]]**
 * [[What is Docker?]]
 * [[Installing Docker]]
-* [[get Docker script]]
-* [[add input files]]
+* [[Get Docker script]]
+* [[Add input files]]
 * [[Run via Docker]]
 
 **[[Standalone predictions on linux]]**
