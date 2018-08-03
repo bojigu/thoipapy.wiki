@@ -1,6 +1,14 @@
 THOIPA is a machine-learning algorithm for the prediction of transmembrane domain (TMD) homodimer interfaces.
 
 ## FAQ
+#### What does THOIPA mean?
+Transmembrane HOmodimer Interface Prediction Algorithm
+
+#### Is there a THOIPA server?
+Sorry, only THOIPA standalone is implemented.
+
+The standalone program (using Docker) is platform-independent.
+
 #### Where is the THOIPA citation?
  * publication is in progress
 
@@ -8,13 +16,19 @@ THOIPA is a machine-learning algorithm for the prediction of transmembrane domai
 * a protein name, the TMD sequence, and the full protein sequence
 
 #### What is the THOIPA output?
-* a probability that residue is at a homotypic TMD interface
+* a probability for each residue that it is at a homotypic TMD interface
 
 #### How accurate is THOIPA?
 * the top 1-5 residues according to THOIPA are particularly useful
 * in blind prediction, THOIPA performs well in comparison to other techniques, however
 * *prediction of protein-protein interaction interfaces is always difficult*
-* we recommend using THOIPA to guide experiments, or in combination with other molecular modelling approaches
+* we recommend using THOIPA
+  * to guide experiments (e.g. choosing which residues to mutate)
+  * in combination with other molecular modelling approaches
+
+#### Does THOIPA give a dimer structure?
+* No. But THOIPA could provide "evolutionary restraints" for your own modelling approaches.
+* THOIPA might help you pick the best structure from automated TMD dimer structure predictors such as [TMDOCK](http://www.membranome.org/tm_server.php)
 
 #### How was THOIPA trained?
 * the training dataset consists of interface residues from TMDs with well-characterised self-interaction
