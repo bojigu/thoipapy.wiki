@@ -1,3 +1,7 @@
+THOIPApy is released under the permissive MIT license, which means you have a lot of freedom to use and modify the code.
+
+However the "Training your own predictor" section of the Wiki isx still under development. Our python code is better annotated than the Wiki :)
+
 ### Locate the settings file template
  * the settings file is in the "settings" folder of the thoipapy program directory
  * thoipapy, settings, ECCpy_settings_template.xlsx 
