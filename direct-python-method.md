@@ -1,4 +1,4 @@
-Using python3:
+This method is possible on linux with the required [[Dependencies]]:
 
     from thoipapy.thoipa import get_md5_checksum, run_THOIPA_prediction
     from thoipapy.utils import make_sure_path_exists
@@ -11,7 +11,7 @@ Using python3:
     md5 = get_md5_checksum(TMD_seq, full_seq)
     run_THOIPA_prediction(protein_name, md5, TMD_seq, full_seq, out_dir)
 
-See notes below for linux [[Dependencies]] and installation instructions.
+See linux [[Dependencies]] and installation instructions.
 
 If you've never coded before:
 * grab [a book](https://www.amazon.com/Head-First-Python-Brain-Friendly-Guide/dp/1449382673)
