@@ -1,5 +1,18 @@
+## I installed with pip
 * pip should already have installed THOIPApy
-* you can test this by going into a python interpreter (e.g. run `python` from the command line), and then from inside the python interpreter, try to import the thoipapy package `import thoipapy`
+* test that THOIPApy is installed
+  * open a python interpreter (e.g. run `python` from the command line)
+  * run `import thoipapy`
   * if there's no error, thoipapy was installed correctly
-  * if you get an error, pip might have installed thoipapy into a different version of python. This might require a bit of troubleshooting to fix.
-  * if you downloaded THOIPApy from GitHub rather than installing via pip, find the "setup.py" in the thoipapy directory, navigate to that directory from the command line, and run `python setup.py develop` to register.
+  * exit back to the command line by typing `exit()`
+* troubleshooting
+  * ModuleNotFoundError: No module named thoipapy
+    * pip might have installed thoipapy into a different version of python. 
+    * troubleshoot [pip with multiple python versions](https://stackoverflow.com/questions/2812520/pip-dealing-with-multiple-python-versions)
+
+## I didn't use pip!
+
+If you downloaded THOIPApy from GitHub directly:
+  * find the "setup.py" in the thoipapy directory
+  * navigate to that directory from the command line
+  * run `python setup.py develop` or  `python setup.py install`
