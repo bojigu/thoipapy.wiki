@@ -1,14 +1,16 @@
 Welcome to the thoipapy wiki!
 
-**[[Preparing input files]]**
+**[[THOIPA standalone basics]]**
+* [[What is THOIPA?]]
 * [[THOIPA input]]
 * [[Direct python method]]
+* [[Interpreting THOIPA output]]
 
 **[[Standalone predictions via Docker]]**
 * [[What is Docker?]]
 * [[Installing Docker]]
-* [[get Docker script]]
-* [[add input files]]
+* [[Get Docker script]]
+* [[Add input files]]
 * [[Run via Docker]]
 
 **[[Standalone predictions on linux]]**
@@ -16,6 +18,9 @@ Welcome to the thoipapy wiki!
 * [[Installing python]]
 * [[Downloading THOIPApy]]
 * [[Installing THOIPApy]]
+* [[Installing FreeContact]]
+* [[Installing Phobius]]
+* [[Testing NCBI BLAST]]
 * [[Running example]]
 
 **[[Training your own predictor]]**
