@@ -1,6 +1,6 @@
 Welcome to the thoipapy wiki!
 
-**Preparing input files**
+**[[Preparing input files]]**
 * [[THOIPA input]]
 * [[The pythonic way]]
 
