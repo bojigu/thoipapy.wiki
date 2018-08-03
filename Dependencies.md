@@ -4,8 +4,14 @@
 * THOIPApy is platform independent. However due to external software (below), the standalone predictor currently only works on Linux
 * In theory, THOIPApy should run on a Linux virtual machine and via Docker
 
+### Python
+ * we recommend [Anaconda python](https://www.anaconda.com/download/), which contains most standard scientific packages
+    * see the eccpy Wiki for notes on [installation](https://github.com/teese/eccpy/wiki/Installing-python), [updating](https://github.com/teese/eccpy/wiki/Updating-python), and also on Windows, [setting up environmental variables](https://github.com/teese/eccpy/wiki/Win-environmental-variables).
+
 ### Python dependencies
-* a number of python dependencies should be automatically installed via pip. These include numpy, scipy, scikit-learn, biopython, pandas, matplotlib, seaborn, and some small packages by Mark Teese (korbinian, pytoxr, weighslide)
+* `pip install thoipapy` should install the necessary python dependencies
+* standard scientific packages : numpy, scipy, scikit-learn, biopython, pandas, matplotlib, seaborn
+* packages of Mark Teese : korbinian, pytoxr, weighslide
 
 ### External software dependencies
 * freecontact
