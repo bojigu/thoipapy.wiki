@@ -1,3 +1,10 @@
+# Our Docker setup
+In the docker_thoipapy folder, there are three main files named:
+ * dockerfile ,a text document that contains all the commands a user could call on the command line to assemble an image, the dockerfile mainly install perl, python, freecontact, thoipapy, thoipapy dependencies in the docker environment.
+ * app.py, the standalone thoipapy prediction application python script.
+ * requirements.txt, the python dependencies for thoipapy.  
+
+# Our Docker script
 ### Install Perl Image
  * FROM perl:5.20
 
