@@ -4,7 +4,7 @@
   * start menu, Docker Quickstart Terminal
   * the terminal looks like this:
 
-![run docker1](https://github.com/bojigu/thoipapy/blob/master/docs/run_docker1.png)  
+![run docker1](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker1.png)  
 * in Linux
   * use a regular terminal
 
