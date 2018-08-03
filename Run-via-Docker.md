@@ -42,7 +42,7 @@ Copy all output files to computer.
 
 For example, if the CONTAINER ID is 1204803a81c8:
 
-`docker cp 1204803a81c8:/app/output/ ./output/`
+`docker cp 1204803a81c8:/app/bnip3/ ./output/`
 
 ### Alternatively, copy the individual THOIPA output files to computer
 `docker cp 1204803a81c8:/app/output/bnip3/THOIPA_out.xlsx ./output/THOIPA_out.xlsx`
