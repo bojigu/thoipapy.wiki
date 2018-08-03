@@ -1,6 +1,7 @@
 ![THOIPApy logo](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/THOIPApy_logo.png)
 
 **[[THOIPA standalone basics]]**
+* [[What is THOIPA?]]
 * [[THOIPA input]]
 * [[Direct python method]]
 * [[Interpreting THOIPA output]]
