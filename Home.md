@@ -1,4 +1,4 @@
-Welcome to the thoipapy wiki!
+Welcome to the THOIPA wiki!
 
 **[[THOIPA standalone basics]]**
 * [[What is THOIPA?]]
