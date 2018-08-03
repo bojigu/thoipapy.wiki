@@ -1,4 +1,4 @@
-### open appropriate command-line terminal
+### Open appropriate command-line terminal
 
 * in Windows
   * start menu, Docker Quickstart Terminal
@@ -12,7 +12,7 @@
 https://docs.docker.com/get-started/
 
 
-### navigate to the docker_thoipapy directory where thoipapy docker is, e.g:
+### Navigate to the docker_thoipapy directory where thoipapy docker is, e.g:
 * in Windows
   * `cd /Where/docker_thoipapy/folder/is`
 * in Linux
