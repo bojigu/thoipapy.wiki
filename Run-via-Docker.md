@@ -26,16 +26,26 @@ https://docs.docker.com/get-started/
 `docker build -t thoipa .`
 
 Don't forget the period `.` in the above line. The download can take longer than 5 minutes, depending on your internet connection.
+During this step, everything in the docker_thoipa folder (including your input proteins) will be transferred into the docker container.
 ![run docker2](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker2.png) 
 
 ### Run standalone THOIPA
-`docker run thoipa`
+run `docker run thoipa`
 
+This runs docker on the files in the container, transferred during the `docker build -t thoipa .` step.
+
+It is normal for the program to pause after "starting_download_homologues_from_NCBI." This typically takes 2-10 minutes for each protein, depending on the NCBI BLAST server.
 ![run docker3](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker3.png)  
+
+
 The THOIPA prediction for each residue will be printed on the terminal:
 ![run docker4](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker4.png)  
 
 See [[Interpreting THOIPA output]].
+
+### Adjusting the input files
+After changing the files in the "input" folder, run both 
+`docker build -t thoipa .` and `docker run thoipa` commands again.
 
 ### Transfer output from Docker container to your computer
 Get the Docker CONTAINER ID for thoipa:
