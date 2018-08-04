@@ -1,8 +1,10 @@
 ## delete containers
 * after docker implementation of THOIPA finishes, the images are still saved on your hard-drive
-* to free up space, delete everything with the following command
+* to free up space, delete containers with the following command
 
 `docker system prune`
+
+After running the prune command, building a new container with `docker build -t thoipa .` will take longer, as all dependencies need to be downloaded again.
 
 ## optional
 ### check that there are no more containers
