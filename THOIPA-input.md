@@ -2,7 +2,7 @@
   * a protein name
   * the TMD sequence
   * the full protein sequence
-* If you think programming could be fun, try [[The pythonic way]]
+* If you think programming could be fun, try [[Direct python method]]
 * The easiest way to run THOIPA is to package the above information into a csv input file entitled "your_protein_name.txt"
    * CSV = comma-separated-values
    * can be created in excel (File, save-as, choose format : "CSV (comma delimited) *.csv")
@@ -24,9 +24,10 @@ your_protein_name.txt
     TMD_seq,AAVMMGLAAIGAAIGIGILG
     full_seq,MENLNMDLLYMAAAVMMGLAAIGAAIGIGILGGKFLEGAARQPDLIPLLRTQFFIVMGLVDAIPMIAVGLGLYVMFAVA
 
-* save it, copy it into an appropriate empty folder (entitled "input"?)
+* protein names should not contain commas
 
-### Your folder can contain multiple input files for different proteins :
+### Create a folder containing the input files for all proteins of interest :
+e.g.
 
 1c17_A.txt
 
