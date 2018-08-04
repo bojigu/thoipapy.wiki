@@ -30,7 +30,7 @@ During this step, everything in the docker_thoipa folder (including your input p
 ![run docker2](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker2.png) 
 
 ### Run standalone THOIPA
-run `docker run thoipa`
+`docker run thoipa`
 
 This runs docker on the files in the container, transferred during the `docker build -t thoipa .` step.
 
