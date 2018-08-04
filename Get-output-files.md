@@ -13,6 +13,9 @@ Now using your own CONTAINER ID, run the command to copy output files to compute
 
 `docker cp 1204803a81c8:/app/output/ ./`
 
-Next step:
+### See [[Interpreting THOIPA output]].
+
+
+## Next step:
 
 [[Remove docker containers]]
