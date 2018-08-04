@@ -42,8 +42,10 @@ The THOIPA prediction for each residue will be printed on the terminal:
 ![run docker4](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker4.png)  
 
 ### Re-running with different input files
-After changing the files in the "input" folder, run both 
+After changing the files in the "input" folder, delete any subfolders in the output folder, then run both 
 `docker build -t thoipa .` and `docker run thoipa` commands again.
+
+Building the container should be a lot quicker the second time.
 
 ### Next step
 [[Get output files]]
