@@ -41,19 +41,9 @@ It is normal for the program to pause after "starting_download_homologues_from_N
 The THOIPA prediction for each residue will be printed on the terminal:
 ![run docker4](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker4.png)  
 
-See [[Interpreting THOIPA output]].
-
-### Adjusting the input files
+### Re-running with different input files
 After changing the files in the "input" folder, run both 
 `docker build -t thoipa .` and `docker run thoipa` commands again.
 
-### Transfer output from Docker container to your computer
-Get the Docker CONTAINER ID for thoipa:
-`docker container ls --all`
-![run docker5](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker5.png)  
-
-Copy all output files to computer.
-
-For example, if the CONTAINER ID is 1204803a81c8:
-
-`docker cp 1204803a81c8:/app/output/ ./`
+### Next step
+[[Get output files]]
