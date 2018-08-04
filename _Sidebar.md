@@ -12,6 +12,8 @@
 * [[Get Docker script]]
 * [[Add input files]]
 * [[Run via Docker]]
+* [[Get output files]]
+* [[Remove docker containers]]
 
 **[[Standalone predictions on linux]]**
 * [[Dependencies]]
