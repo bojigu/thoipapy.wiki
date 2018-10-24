@@ -1,4 +1,4 @@
-The downloaded docker_thoipapy folder should contain an "input" subfolder.  
+The downloaded docker_thoipapy folder should contain an "input" subfolder and look similar to the following.  
 
 
 ![THOIPApy logo](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/docker_thoipapy_folder.png)
