@@ -20,8 +20,18 @@ In the docker_thoipapy folder, there are three main files named:
         build-essential \
         graphviz git \
     && rm -rf /var/lib/apt/lists/*
+
 ### Install freecontact
  * RUN apt-get update && apt-get install -y --no-install-recommends freecontact && rm -r /var/lib/apt/lists/*
+
+### Setup working directory
+Set the working directory to /app
+
+`WORKDIR /app`
+
+Copy the current directory contents into the container at /app
+
+`ADD . /app`
 
 ### Install python dependencies for thoipapy
  * RUN pip install -r requirements.txt
