@@ -6,8 +6,7 @@ Use an [appropriate command](https://stackoverflow.com/questions/16840409/how-to
 
 ![run docker6](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker6.png)  
 
-* find "thoipa" under the IMAGE column
-* find the CONTAINER_ID associated with the thoipa image
+* find the "CONTAINER_ID" associated with the "thoipa" image
 * run the command to copy the files from the docker container to your computer
 
 `docker cp YOUR_CONTAINER_ID:/app/output/ ./`
