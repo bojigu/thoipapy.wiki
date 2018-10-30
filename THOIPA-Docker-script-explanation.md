@@ -8,7 +8,7 @@ In the docker_thoipapy folder, there are three main files named:
 ### Install Perl Image
  * FROM perl:5.20
 
-### Install Perl Image
+### Install Python Image
  * FROM python:3.6-slim
 
 ### Install necessary dependencies
@@ -27,7 +27,7 @@ In the docker_thoipapy folder, there are three main files named:
  * RUN pip install -r requirements.txt
 
 ### Install thoipapy module using pip
- * RUN pip install --index-url https://test.pypi.org/simple/ thoipapy
+ * RUN pip install thoipapy
 
 ### Run the thoipapy standalone application
  * CMD python -W ignore app.py -i input.txt -f ./
