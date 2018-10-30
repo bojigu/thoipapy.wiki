@@ -15,3 +15,6 @@ THOIPA prediction csv and excel files include the following :
  * residue_number: the residue position in the TMD
  * residue_name: the residue type
  * THOIPA: THOIPA prediction score. Interface residues have higher scores.
+
+
+For further details on THOIPA output, see the FAQ in [[What is THOIPA?]].
