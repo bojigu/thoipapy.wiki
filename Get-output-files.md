@@ -19,8 +19,8 @@ E.g.
 
 ![run docker7](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker7.png)  
 
-### See [[Interpreting THOIPA output]].
-
 ### Next step:
-
 [[Remove docker containers]]
+
+### See also
+[[Interpreting THOIPA output]]
