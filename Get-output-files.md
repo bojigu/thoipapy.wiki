@@ -1,21 +1,26 @@
 ### Transfer output from Docker container to your computer
-`docker container ls --all`
 
-the output looks like this
-![run docker5](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker5.png)  
+Use an [appropriate command](https://stackoverflow.com/questions/16840409/how-to-list-containers-in-docker) to list the previously created docker containers.
+
+`docker ps -l`
+
+![run docker6](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker6.png)  
 
 * find "thoipa" under the IMAGE column
-* find the CONTAINER ID associated with the thoipa image
-* paste the following into a text file `docker cp 1204803a81c8:/app/output/ ./`
-* select and copy your thoipa CONTAINER ID
-* replace the example CONTAINER ID (1204803a81c8) with your own CONTAINER ID
+* find the CONTAINER_ID associated with the thoipa image
+* run the command to copy the files from the docker container to your computer
 
-Now using your own CONTAINER ID, run the command to copy output files to computer.
+`docker cp YOUR_CONTAINER_ID:/app/output/ ./`
 
-`docker cp 1204803a81c8:/app/output/ ./`
+E.g.
+
+`docker cp 30c9b3460d04:/app/output/ ./`
+
+* An output directory should now be created, with the relevant output files.
+
+![run docker7](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker7.png)  
 
 ### See [[Interpreting THOIPA output]].
-
 
 ### Next step:
 
