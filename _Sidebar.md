@@ -14,6 +14,7 @@
 * [[Run via Docker]]
 * [[Get output files]]
 * [[Remove docker containers]]
+* [[Docker troubleshooting]]
 
 **[[Standalone predictions on linux]]**
 * [[Dependencies]]
