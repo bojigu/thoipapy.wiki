@@ -1,19 +1,24 @@
-## delete containers
-* after docker implementation of THOIPA finishes, the images are still saved on your hard-drive
-* to free up space, delete containers with the following command
+### delete downloaded docker components
+* to free up space, delete old containers with the following command
 
 `docker system prune`
 
-After running the prune command, building a new container with `docker build -t thoipa .` will take longer, as all dependencies need to be downloaded again.
+NOTE: After running the prune command, building a new container with `docker build -t thoipa .` will take longer, as all dependencies need to be downloaded again.
 
-## optional
-### check that there are no more containers
+### OPTIONAL: kill docker running processes
+The THOIPA docker should exit automatically, and be listed as "exited(0)" in the list of containers. However, you can specifically kill the process as follows:
+
+`docker kill YOUR_CONTAINER_ID`
+
+### OPTIONAL: check that all containers are deleted
+After running `docker system prune`, use an [appropriate command](https://stackoverflow.com/questions/16840409/how-to-list-containers-in-docker) to check that there are no more containers
 
 `docker container ls -all`
 
-After running `docker run thoipa`, this shows the containers. If you've run the "prune" command, this should return the header (CONTAINER ID, IMAGE, etc) to an empty table with no actual CONTAINER IDs
+OR
 
-### closing docker processes
-Currently the thoipa docker should exit automatically [listed as exited(0) in the container table], so there should be no need to actually kill the running container using the following line
+`docker ps -a`
 
-`docker kill YOUR_CONTAINER_ID`
+If all previous container have been deleted, this should return an empty table header. 
+
+![run docker8](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker8.png)  
