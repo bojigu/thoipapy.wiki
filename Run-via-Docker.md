@@ -32,17 +32,16 @@ The contents of the docker_thoipa directory (including your input proteins) will
 ### Run standalone THOIPA
 `docker run thoipa`
 
-It is normal for the program to pause after "starting_download_homologues_from_NCBI." Downloading takes 2-10 minutes per protein.
-![run docker3](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker3.png)  
+It is normal for the program to pause after "starting_download_homologues_from_NCBI." Downloading takes 2-10 minutes per protein, depending on the NCBI servers.
 
-THOIPA predictions are printed on the screen.
-![run docker4](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker4.png)  
+Progress is logged to the console. When finished, the THOIPA prediction for each protein is also shown.
 
-### Re-running with different input files
+![run docker3b](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker3b.png)  
+
+### Re-running for different input files
 Change the files in the "input" folder as desired, delete the output folder, then re-run :  
 `docker build -t thoipa .`  
 `docker run thoipa`
-
 
 ### Next step
 [[Get output files]]
