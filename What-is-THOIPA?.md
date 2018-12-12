@@ -34,11 +34,10 @@ The standalone program (using Docker) is platform-independent.
 * the training dataset consists of interface residues from TMDs with well-characterised self-interaction
 * THOIPA is a classifier. The training residues were labelled as either "interface" or "non-interface."
 
-#### Why is the THOIPA prediction so AWESOMELY ACCURATE for Glycophorin A and BNIP3?
-* these TMDs were in the training dataset
-* the machine-learning algorithm is simply "remembering" the experimental data
-* see the associated publication for the full list of proteins used for training
-* we recommend testing THOIPA on TMDs where the interface is proposed but not certain
+#### Why is the THOIPA prediction so AMAZINGLY ACCURATE for well-studied TMD dimers such as Glycophorin A?
+* the THOIPA machine learning algorithm utilises a [training dataset](https://osf.io/rxqyw/) that included well-studied TMDs such as Glcophorin A and BNIP3.
+* if your input protein is in the training dataset, the THOIPA result will match the available experimental data. This is not a true prediction. The result will also differ from the predictions in the associated THOIPA publication, which were obtained using "leave-one-out" validation methods.
+* TIP: avoid using THOIPA for TMDs in the training dataset
 
 #### Can THOIPA predict hot spots (protein-protein interaction sites) between polytopic proteins?
 * usually not
