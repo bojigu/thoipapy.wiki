@@ -1,4 +1,6 @@
-Welcome to the THOIPA wiki!
+Welcome to the THOIPA wiki.
+
+Visit the THOIPA website at http://www.thoipa.org/
 
 **[[THOIPA standalone basics]]**
 * [[What is THOIPA?]]
