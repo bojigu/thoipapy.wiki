@@ -10,7 +10,7 @@
 
 ### Python dependencies
 * `conda create --name thoipapy` to create a virtual environment for thoipapy
-* `conda activate thoipapy` to activate
+* `conda activate thoipapy` to activate the virtual environment named "thoipapy"
 * `conda install pip`
 * `pip install thoipapy` should install the necessary python dependencies
 * required scientific packages : numpy, scipy, scikit-learn, biopython, pandas, matplotlib, seaborn
