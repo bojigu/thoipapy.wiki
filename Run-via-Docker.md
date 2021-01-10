@@ -1,3 +1,5 @@
+### UPDATE: The following page is deprecated. We no longer recommend the older docker scripts available at https://github.com/bojigu/docker_thoipapy. Please contact us if you require a dockerised THOIPA server.
+
 ### RECOMMENDED : follow steps in Docker "getting started"
 https://docs.docker.com/get-started/
 
