@@ -24,7 +24,6 @@ Visit the THOIPA website at http://www.thoipa.org/
 * [[Installing THOIPApy]]
 * [[Installing FreeContact]]
 * [[Installing Phobius]]
-* [[Testing NCBI BLAST]]
 * [[Running example]]
 
 **[[Training your own predictor]]**
