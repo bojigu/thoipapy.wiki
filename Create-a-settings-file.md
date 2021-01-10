@@ -1,14 +1,7 @@
-THOIPApy is released under the permissive MIT license, which means you have a lot of freedom to use and modify the code.
+THOIPApy is released under the permissive MIT license.
 
-However the "Training your own predictor" section of the Wiki isx still under development. Our python code is better annotated than the Wiki :)
-
-### Locate the settings file template
- * the settings file is in the "settings" folder of the thoipapy program directory
- * thoipapy, settings, ECCpy_settings_template.xlsx 
-![setting file](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/setting_file1.png)
-### Copy settings template  
-Tabs in the settings file:
- * run_settings
- * file_locations
- * variables
- * features
+To create your own prediction model from a set of proteins of interest, see the following resources:
+* the appropriate pipeline [functional test](https://github.com/bojigu/thoipapy/blob/develop/test/functional/test_ml_pipeline.py) in the code
+* the protein lists (train/test/all) and other resources in the [online data submitted to the Open Science Foundation](https://osf.io/rxqyw/) that accompanied the [THOIPA scientific article](https://doi.org/10.1016/j.csbj.2020.09.035)
+* the example [settings files](https://github.com/bojigu/thoipapy/tree/develop/thoipapy/setting) in the codebase
+* the steps listed in run.py
