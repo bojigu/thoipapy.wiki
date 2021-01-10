@@ -10,7 +10,6 @@
 * [[What is Docker?]]
 * [[Installing Docker]]
 * [[Get Docker script]]
-* [[Add input files]]
 * [[Run via Docker]]
 * [[Get output files]]
 * [[Remove docker containers]]
@@ -28,4 +27,3 @@
 
 **[[Training your own predictor]]**
 * [[Create a settings file]]
-* [[Add data locations]]
