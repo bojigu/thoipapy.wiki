@@ -27,4 +27,4 @@ Visit the THOIPA website at http://www.thoipa.org/
 * [[Running example]]
 
 **[[Training your own predictor]]**
-* [[Create a settings file]]
+* [[Resources to train your own predictor]]
