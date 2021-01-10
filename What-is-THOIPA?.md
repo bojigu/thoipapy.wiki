@@ -1,16 +1,15 @@
-THOIPA is a machine-learning algorithm for the prediction of transmembrane domain (TMD) homodimer interfaces.
+THOIPA is a machine-learning algorithm for the prediction of transmembrane domain (TMD) homodimer interfaces
 
 ## FAQ
 #### What does THOIPA mean?
-Transmembrane HOmodimer Interface Prediction Algorithm
+* Transmembrane HOmodimer Interface Prediction Algorithm
 
 #### Is there a THOIPA server?
-Sorry, only THOIPA standalone is implemented.
+* yes, [www.thoipa.org](http://www.thoipa.org/)
+* the THOIPA API and webserver is fully dockerised and can also be run locally. Please contact us as required.
 
-The standalone program (using Docker) is platform-independent.
-
-#### Where is the THOIPA citation?
- * publication is in progress
+#### What is the THOIPA citation?
+ * [Yao Xiao, Bo Zeng, Nicola Berner, Dmitrij Frishman, Dieter Langosch, and Mark George Teese (2020) Experimental determination and data-driven prediction of homotypic transmembrane domain interfaces, Computational and Structural Biotechnology Journal](https://doi.org/10.1016/j.csbj.2020.09.035)
 
 #### What is the THOIPA input?
 * a protein name, the TMD sequence, and the full protein sequence
@@ -20,8 +19,7 @@ The standalone program (using Docker) is platform-independent.
 
 #### How accurate is THOIPA?
 * the top 1-5 residues according to THOIPA are particularly useful
-* in blind prediction, THOIPA performs well in comparison to other techniques, however
-* *prediction of protein-protein interaction interfaces is always difficult*
+* in blind prediction, THOIPA performs well in comparison to other techniques, however *prediction of protein-protein interaction interfaces is still an immense challenge*
 * we recommend using THOIPA
   * to guide experiments (e.g. choosing which residues to mutate)
   * in combination with other molecular modelling approaches
@@ -34,23 +32,26 @@ The standalone program (using Docker) is platform-independent.
 * the training dataset consists of interface residues from TMDs with well-characterised self-interaction
 * THOIPA is a classifier. The training residues were labelled as either "interface" or "non-interface."
 
-#### Why is the THOIPA prediction so AMAZINGLY ACCURATE for well-studied TMD dimers such as Glycophorin A?
-* the THOIPA machine learning algorithm utilises a [training dataset](https://osf.io/rxqyw/) that included well-studied TMDs such as Glcophorin A and BNIP3.
-* if your input protein is in the training dataset, the THOIPA result will match the available experimental data. This is not a true prediction. The result will also differ from the predictions in the associated THOIPA publication, which were obtained using "leave-one-out" validation methods.
-* TIP: avoid using THOIPA for TMDs in the training dataset
+#### Can THOIPA be applied to any TMD?
+* yes, the vast majority of TMDs can be tested. 
+* because single-pass membrane proteins evolve quickly, THOIPA does not require a minimum number of homologues. This approach differs from most predictors of residue contacts in multi-pass membrane proteins, where homologues are typically plentiful
+* The webserver has implemented some minor restrictions.
+  * TMD length must be between 13-30 residues
+  * full protein length must be between 40-5000 residues
+* we do not recommend using THOIPA for proteins in the 40-protein [training dataset](https://osf.io/rxqyw/) that included well-studied TMDs such as Glcophorin A. Any THOIPA prediction for these 40 proteins may include some machine "remembering" rather than machine learning. However, since the model relies on only a small number of features, the THOIPA results still differ substantially from the original experimental data. See the [full article](https://doi.org/10.1016/j.csbj.2020.09.035) for details.
 
 #### Can THOIPA predict hot spots (protein-protein interaction sites) between polytopic proteins?
 * usually not
 * most protein-protein interactiong involves non-self, heterotypic helix contacts (e.g. TM1 contacting TM3)
-* if you are sure that there is homotypic interaction
+* THOIPA would only be useful if you are sure that there is homotypic interaction (e.g. TM1 contacting TM1 in a parallel orientation)
 
-#### Does THOIPA help me predict membrane protein folding?
-* No. 
+#### Can THOIPA predict residues driving polytopic membrane protein folding?
+* no 
 * THOIPA only predicts homotypic TMD interfaces. 
-* Folding of polytopic (multi-pass) proteins involves heterotypic helix contacts
+* folding of polytopic (multi-pass) proteins involves heterotypic helix contacts
 
 #### Can THOIPA predict if my TMD forms a dimer?
-* No. THOIPA assumes that any input sequence is an experimentally confirmed dimer
+* no. THOIPA assumes that any input sequence is an experimentally confirmed dimer
 
 #### Can THOIPA predict interfaces for TMD trimers and higher oligomers?
-* Yes. However most of the training dataset is assumed to be at least "dimer-like." 
+* yes. However most of the training dataset is assumed to be at least "dimer-like." 
