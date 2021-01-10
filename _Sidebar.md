@@ -22,7 +22,6 @@
 * [[Installing THOIPApy]]
 * [[Installing FreeContact]]
 * [[Installing Phobius]]
-* [[Testing NCBI BLAST]]
 * [[Running example]]
 
 **[[Training your own predictor]]**
