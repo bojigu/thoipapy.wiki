@@ -1,3 +1,5 @@
+### UPDATE: The following page is deprecated. We no longer recommend the older docker scripts available at https://github.com/bojigu/docker_thoipapy. Please contact us if you require a dockerised THOIPA server.
+
 ### Transfer output from Docker container to your computer
 
 Use an [appropriate command](https://stackoverflow.com/questions/16840409/how-to-list-containers-in-docker) to list the previously created docker containers.
