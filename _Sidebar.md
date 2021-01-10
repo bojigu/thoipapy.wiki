@@ -25,4 +25,4 @@
 * [[Running example]]
 
 **[[Training your own predictor]]**
-* [[Create a settings file]]
+* [[Resources to train your own predictor]]
