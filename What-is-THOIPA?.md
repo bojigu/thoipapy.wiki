@@ -5,8 +5,7 @@ THOIPA is a machine-learning algorithm for the prediction of transmembrane domai
 * Transmembrane HOmodimer Interface Prediction Algorithm
 
 #### Is there a THOIPA server?
-* yes, [www.thoipa.org](http://www.thoipa.org/)
-* the THOIPA API and webserver is fully dockerised and can also be run locally. Please contact us as required.
+* yes, [www.thoipa.org](https://www.thoipa.org/)
 
 #### What is the THOIPA citation?
  * [Yao Xiao, Bo Zeng, Nicola Berner, Dmitrij Frishman, Dieter Langosch, and Mark George Teese (2020) Experimental determination and data-driven prediction of homotypic transmembrane domain interfaces, Computational and Structural Biotechnology Journal](https://doi.org/10.1016/j.csbj.2020.09.035)
@@ -38,7 +37,7 @@ THOIPA is a machine-learning algorithm for the prediction of transmembrane domai
 * The webserver has implemented some minor restrictions.
   * TMD length must be between 13-30 residues
   * full protein length must be between 40-5000 residues
-* we do not recommend using THOIPA for proteins in the 40-protein [training dataset](https://osf.io/rxqyw/) that included well-studied TMDs such as Glcophorin A. Any THOIPA prediction for these 40 proteins may include some machine "remembering" rather than machine learning. However, since the model relies on only a small number of features, the THOIPA results still differ substantially from the original experimental data. See the [full article](https://doi.org/10.1016/j.csbj.2020.09.035) for details.
+* we do not recommend using THOIPA for proteins in the 40-protein [training dataset](https://osf.io/txjev/) that included well-studied TMDs such as Glycophorin A. Any THOIPA prediction for these 40 proteins may include some machine "remembering" rather than machine learning. However, since the model relies on only a small number of features, the THOIPA results still differ substantially from the original experimental data. See the [full article](https://doi.org/10.1016/j.csbj.2020.09.035) for details.
 
 #### Can THOIPA predict hot spots (protein-protein interaction sites) between polytopic proteins?
 * usually not

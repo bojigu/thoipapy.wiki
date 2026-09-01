@@ -1,20 +1,18 @@
-Example output folder:  
-![run docker9](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/run_docker9.png) 
-
-THOIPA outputs include:
+Each protein's output folder contains:
 
 **THOIPA_out.xlsx :** THOIPA predictions in excel format  
-**THOIPA_out.csv :** THOIPA predictions in human-readable tab format (data separated by whitespace)  
-**input.csv :** original input sequence  
-**heatmap.png :** Heatmap of conservation, polarity, coevolution, and THOIPA prediction for each residue.  
+**THOIPA_out.csv :** THOIPA predictions in human-readable format (data separated by whitespace)  
+**heatmap.png / heatmap.pdf :** heatmap of conservation, polarity, coevolution, and THOIPA prediction for each residue  
+**input.csv :** copy of the original input sequences  
+**logfile.txt :** log of the prediction run  
+**datafiles/ :** intermediate files, including the cached BLAST results and the full feature table (THOIPA_full_out.csv)
 
-THOIPA prediction csv and excel files include the following :  
-  
-![output2](https://github.com/bojigu/thoipapy/blob/master/thoipapy/docs/output2.png)  
-  
- * residue_number: the residue position in the TMD
- * residue_name: the residue type
+THOIPA prediction csv and excel files include the following :
+
+![output2](https://github.com/bojigu/thoipapy/blob/develop/thoipapy/docs/output2.png)
+
+ * residue number: the residue position in the TMD
+ * residue name: the residue type
  * THOIPA: THOIPA prediction score. Interface residues have higher scores.
-
 
 For further details on THOIPA output, see the FAQ in [[What is THOIPA?]].

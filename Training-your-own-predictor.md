@@ -1,6 +1,3 @@
 THOIPApy is released under the permissive MIT license, which means you have a lot of freedom to use and modify the code.
 
-However the "Training your own predictor" section of the Wiki is still under development. Our python code is better annotated than the Wiki :)
-
-* [[Create a settings file]]
-* [[Add data locations]]
+The training pipeline is documented primarily in the code itself. See [[Resources to train your own predictor]] for the entry points.
