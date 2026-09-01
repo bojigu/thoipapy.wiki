@@ -1,6 +1,6 @@
 Welcome to the THOIPA wiki.
 
-Visit the THOIPA website at http://www.thoipa.org/
+Visit the THOIPA website at https://www.thoipa.org/
 
 **[[THOIPA standalone basics]]**
 * [[What is THOIPA?]]
@@ -8,22 +8,12 @@ Visit the THOIPA website at http://www.thoipa.org/
 * [[Direct python method]]
 * [[Interpreting THOIPA output]]
 
-**[[Standalone predictions via Docker]]**
-* [[What is Docker?]]
-* [[Installing Docker]]
-* [[Get Docker script]]
-* [[Run via Docker]]
-* [[Get output files]]
-* [[Remove docker containers]]
-* [[Docker troubleshooting]]
-
 **[[Standalone predictions on linux]]**
 * [[Dependencies]]
 * [[Installing python]]
 * [[Downloading THOIPApy]]
 * [[Installing THOIPApy]]
 * [[Installing FreeContact]]
-* [[Installing Phobius]]
 * [[Running example]]
 
 **[[Training your own predictor]]**
