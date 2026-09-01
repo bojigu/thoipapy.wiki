@@ -1,4 +1,4 @@
 * open a terminal with an activated, empty python environment (see [[Installing python]])
-* run `pip install "thoipapy>=2.1"`
+* run `pip install "thoipapy>=3.0"`
 
-Ask for version 2.1 or newer. Releases up to 1.2.0 (published 2018-2021) install without error but fail on the first prediction: the model they ship is a scikit-learn 0.23 pickle that no current scikit-learn can load.
+Ask for version 3.0 or newer. Releases up to 1.2.0 install without error but fail on the first prediction: the model they ship is a scikit-learn 0.23 pickle that no current scikit-learn can load. 2.0.0 and 2.1.0 run, but they pass the protein name to a shell, and they score the wrong sequence with rate4site whenever the protein name contains a hyphen.

@@ -11,6 +11,6 @@ This method is possible on linux with the required [[Dependencies]]:
     md5 = get_md5_checksum(TMD_seq, full_seq)
     run_THOIPA_prediction(protein_name, md5, TMD_seq, full_seq, out_dir)
 
-Remember to set the `THOIPA_NCBI_CONTACT_EMAIL` environment variable before running (see [[Running example]]), or `THOIPA_LOCAL_BLAST_DB` to search a local BLAST database instead.
+Set `THOIPA_LOCAL_BLAST_DB` to your local BLAST database before running (see [[Standalone predictions on linux]]). Without it, homologues are fetched from NCBI, which also requires `THOIPA_NCBI_CONTACT_EMAIL` to be set.
 
 See linux [[Dependencies]] and installation instructions.
