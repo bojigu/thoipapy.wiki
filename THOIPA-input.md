@@ -1,41 +1,33 @@
-* THOIPA needs the following
-  * a protein name
-  * the TMD sequence
-  * the full protein sequence
-* If you think programming could be fun, try [[Direct python method]]
-* The easiest way to run THOIPA is to package the above information into a csv input file entitled "your_protein_name.txt"
-   * CSV = comma-separated-values
-   * can be created in excel (File, save-as, choose format : "CSV (comma delimited) *.csv")
-   * can be pasted into an empty text file
+THOIPA needs a protein name, the TMD sequence, and the full protein sequence.
 
-### The input csv format: 
+Package that into one input file per protein, named `your_protein_name.txt`, holding three comma-separated rows. The file can be written in any text editor, or saved from excel as "CSV (comma delimited)".
 
-your_protein_name.txt
+### The input format
 
-    name,your_protein_name_here
-    TMD_seq,YOUR_TMD_SEQUENCE_HERE
-    full_seq,YOUR_FULL_PROTEIN_SEQUENCE_HERE
+`your_protein_name.txt`
 
-### An example:
+```
+name,your_protein_name_here
+TMD_seq,YOUR_TMD_SEQUENCE_HERE
+full_seq,YOUR_FULL_PROTEIN_SEQUENCE_HERE
+```
 
-1c17_A.txt
+### An example
 
-    name,1c17_A
-    TMD_seq,AAVMMGLAAIGAAIGIGILG
-    full_seq,MENLNMDLLYMAAAVMMGLAAIGAAIGIGILGGKFLEGAARQPDLIPLLRTQFFIVMGLVDAIPMIAVGLGLYVMFAVA
+`1c17_A.txt`
 
+```
+name,1c17_A
+TMD_seq,AAVMMGLAAIGAAIGIGILG
+full_seq,MENLNMDLLYMAAAVMMGLAAIGAAIGIGILGGKFLEGAARQPDLIPLLRTQFFIVMGLVDAIPMIAVGLGLYVMFAVA
+```
+
+Notes:
+
+* the file extension must be `.txt`; `python -m thoipapy.predict -d` only picks up `.txt` files
 * protein names should not contain commas
+* to run a batch, put one such file per protein in a single folder (`1c17_A.txt`, `Q12983.txt`, `P02724.txt`, and so on) and pass that folder with `-d`
 
-### Create a folder containing the input files for all proteins of interest :
-e.g.
+### The next step
 
-1c17_A.txt
-
-Q12983.txt
-
-P02724.txt
-
-and so on..
-
-### The next step:
-see [[Interpreting THOIPA output]]
+See [[Running example]] and [[Interpreting THOIPA output]]. If you would rather call THOIPA from python, see [[Direct python method]].

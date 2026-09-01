@@ -6,37 +6,52 @@ THOIPA runs standalone on Linux only, because it depends on external programs (f
 
 Create a fresh, empty environment. Every thoipapy dependency is pinned to an exact version, so it will not install cleanly alongside existing packages.
 
-    mamba create --name thoipapy python=3.13
-    mamba activate thoipapy
-    pip install "thoipapy>=3.0"
+```bash
+mamba create --name thoipapy python=3.13
+mamba activate thoipapy
+pip install "thoipapy>=3.0"
+```
 
 Ask for 3.0 or newer. Releases up to 1.2.0 install without error and then fail on the first prediction, because the model they ship is a scikit-learn 0.23 pickle that no current scikit-learn can load. 2.0.0 and 2.1.0 run, but they pass the protein name to a shell and they score the wrong sequence with rate4site whenever that name contains a hyphen.
 
 With this route the external tools must also be on your PATH. On Debian/Ubuntu:
 
-    sudo apt-get install ncbi-blast+ cd-hit rate4site freecontact
+```bash
+sudo apt-get install ncbi-blast+ cd-hit rate4site freecontact
+```
 
 ### Route B: conda environment from the repository (fully reproducible)
 
 This route also pins the python interpreter and the external command-line tools (blast, cd-hit, rate4site), and is how the test suite is run.
 
-    git clone https://github.com/bojigu/thoipapy.git
-    cd thoipapy
-    mamba env create -f environment.yml
-    mamba activate thoipapy
-    pip install -e .
+```bash
+git clone https://github.com/bojigu/thoipapy.git
+cd thoipapy
+mamba env create -f environment.yml
+mamba activate thoipapy
+pip install -e .
+```
 
-freecontact is not packaged for conda on any channel and is installed separately:
+freecontact is not packaged for conda on any channel and is installed separately, either with root:
 
-    sudo apt-get install freecontact        # with root
-    ./scripts/install_freecontact.sh        # without root, into the active environment (Debian/Ubuntu x86_64 only)
+```bash
+sudo apt-get install freecontact
+```
+
+or without root, into the active environment (Debian/Ubuntu x86_64 only):
+
+```bash
+./scripts/install_freecontact.sh
+```
 
 ## Build a local BLAST database
 
 **Do this before running predictions.** THOIPA searches NCBI over the network only as a fallback. NCBI throttles automated clients and queues can run to hours, which is too slow for routine use and unusable for a webserver or a test suite. A local search returns in seconds and gives deeper alignments.
 
-    python scripts/build_local_blast_db.py
-    export THOIPA_LOCAL_BLAST_DB=/mnt/shared/blastdb/uniref90
+```bash
+python scripts/build_local_blast_db.py
+export THOIPA_LOCAL_BLAST_DB=/mnt/shared/blastdb/uniref90
+```
 
 `BLAST_DB_DIR` and `DATABASE_TO_BUILD` are constants at the top of the script; edit them there to choose the location and which database to build.
 
@@ -52,16 +67,25 @@ The script ships entries for Swiss-Prot and UniRef90. UniRef50 follows the same 
 
 ## Running a prediction
 
-Create one input file per protein as described in [[THOIPA input]] — a `.txt` file containing csv rows (name / TMD_seq / full_seq) — then:
+Create one input file per protein as described in [[THOIPA input]] — a `.txt` file containing csv rows (name / TMD_seq / full_seq) — then run every file in a folder:
 
-    python -m thoipapy.predict -d /path/to/your/input     # runs every .txt file in the folder
-    python -m thoipapy.predict -i /path/to/one/protein.txt    # runs a single file
+```bash
+python -m thoipapy.predict -d /path/to/your/input
+```
+
+or a single file:
+
+```bash
+python -m thoipapy.predict -i /path/to/one/protein.txt
+```
 
 Add `-f /path/to/output` to choose the output folder; by default an `output` folder is created next to the input folder. See [[Running example]] and [[Interpreting THOIPA output]].
 
 If `THOIPA_LOCAL_BLAST_DB` is not set, the BLAST step goes to NCBI instead. NCBI requires automated clients to identify themselves, so that path also needs a contact address, and predictions raise an error without one:
 
-    export THOIPA_NCBI_CONTACT_EMAIL=your.name@example.com
+```bash
+export THOIPA_NCBI_CONTACT_EMAIL=your.name@example.com
+```
 
 ## Details
 
