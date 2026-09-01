@@ -1,18 +1,17 @@
-## I installed with pip
-* pip should already have installed THOIPApy
-* test that THOIPApy is installed
-  * open a python interpreter (e.g. run `python` from the command line)
-  * run `import thoipapy`
-  * if there's no error, thoipapy was installed correctly
-  * exit back to the command line by typing `exit()`
-* troubleshooting
-  * ModuleNotFoundError: No module named thoipapy
-    * pip might have installed thoipapy into a different version of python. 
-    * troubleshoot [pip with multiple python versions](https://stackoverflow.com/questions/2812520/pip-dealing-with-multiple-python-versions)
+## Installed with pip
 
-## I didn't use pip!
+Check the install:
 
-If you downloaded THOIPApy from GitHub directly:
-  * find the "setup.py" in the thoipapy directory
-  * navigate to that directory from the command line
-  * run `python setup.py develop` or  `python setup.py install`
+    python -c "import thoipapy; print(thoipapy.__file__)"
+
+A `ModuleNotFoundError` here usually means pip installed into a different python than the one on your PATH. Activate the environment you installed into, or call pip as `python -m pip`.
+
+## Installing from source
+
+If you cloned the repository from GitHub, install from the repository root into a fresh environment:
+
+    conda env create -f environment.yml
+    conda activate thoipapy
+    pip install -e .
+
+This is the fully reproducible route: environment.yml also pins the python interpreter and the external command-line tools (blast, cd-hit, rate4site).

@@ -1,23 +1,20 @@
 ## THOIPA standalone predictor dependencies
 
 ### Operating system
-* THOIPApy is platform independent. However due to external software (below), the standalone predictor currently only works on Linux
-* In theory, THOIPApy should run on a Linux virtual machine and via Docker
+* Linux only. The pipeline calls external programs (freecontact, cd-hit, rate4site) that are not available on Windows or macOS.
 
 ### Python
- * we recommend [Anaconda python](https://www.anaconda.com/download/), which contains most standard scientific packages
-    * see the eccpy Wiki for notes on [installation](https://github.com/teese/eccpy/wiki/Installing-python), [updating](https://github.com/teese/eccpy/wiki/Updating-python), and also on Windows, [setting up environmental variables](https://github.com/teese/eccpy/wiki/Win-environmental-variables).
+* python 3.12 or newer (tested on python 3.13), see [[Installing python]]
+* every python dependency is pinned to an exact version, deliberately: THOIPA is scientific software whose output must stay reproducible, and a version range resolves to something different on every install
+* because of the exact pins, install thoipapy into a fresh, empty environment
 
-### Python dependencies
-* `conda create --name thoipapy` to create a virtual environment for thoipapy
-* `conda activate thoipapy` to activate the virtual environment named "thoipapy"
-* `conda install pip`
-* `pip install thoipapy` should install the necessary python dependencies
-* required scientific packages : numpy, scipy, scikit-learn, biopython, pandas, matplotlib, seaborn
-* required packages of Mark Teese should also be installed : korbinian, pytoxr, weighslide
+### Python packages
+* installed automatically by `pip install "thoipapy>=2.1"`
+* main scientific stack: numpy, scipy, scikit-learn, biopython, pandas, matplotlib, seaborn (exact versions in [pyproject.toml](https://github.com/bojigu/thoipapy/blob/develop/pyproject.toml))
 
-### External software dependencies
-* freecontact
-* phobius (which requires perl)
-* CD-HIT
-* rate4site
+### External software
+* blast, cd-hit and rate4site
+  * installed by the repository's [environment.yml](https://github.com/bojigu/thoipapy/blob/develop/environment.yml) (the reproducible route), or
+  * on Debian/Ubuntu: `sudo apt-get install ncbi-blast+ cd-hit rate4site`
+* freecontact — not packaged for conda on any channel, see [[Installing FreeContact]]
+* phobius and perl are **no longer required**: the n_TMDs feature was dropped in thoipapy 2.0.0 and the model was retrained without it ([details](https://github.com/bojigu/thoipapy/blob/develop/docs/n_TMDs_dropped.md))

@@ -1,6 +1,9 @@
-FreeContact is a protein residue contact predictor optimized for speed:  
-https://rostlab.org/owiki/index.php/FreeContact  
-FreeContact and the Perl and Python modules are available in Debian, it can be installed directly using:  
-apt-get install freecontact  
-or the source code can be obtained at:  
-ftp://rostlab.org/free/
+FreeContact is a protein residue contact predictor optimized for speed, developed by the Rost lab.
+
+FreeContact is packaged for Debian/Ubuntu and can be installed directly:
+
+    sudo apt-get install freecontact
+
+Without root, it can be installed into the active conda environment using the helper script in the thoipapy repository (Debian/Ubuntu x86_64 only):
+
+    ./scripts/install_freecontact.sh

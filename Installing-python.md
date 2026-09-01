@@ -1,9 +1,9 @@
-Python is a programming language that is powerful but easy to learn. It is free, platform-independent, and popular among scientists.
+THOIPApy requires python 3.12 or newer (it is tested on python 3.13) and runs on Linux only.
 
-To run ECCpy we recommend installing the Anaconda python distribution. This includes all necessary modules (setuptools, numpy, scipy, pandas, matplotlib). If you already have python 3 installed, you could also install and update these modules separately.
+We recommend [Miniforge](https://github.com/conda-forge/miniforge) or any other conda/mamba distribution to manage python environments:
 
-**Python 3 Installation:**
-* find the "Anaconda Python" download page
-* download python 3 (e.g. python 3.5)
-* install (as administrator, if necessary)
-* TIP: many online videos are available showing step-by-step python installation (Link)
+* download and install Miniforge for Linux
+* create a dedicated environment: `conda create --name thoipapy python=3.13`
+* activate it: `conda activate thoipapy`
+
+The dedicated, empty environment matters: thoipapy pins every dependency to an exact version and will not install cleanly alongside existing packages.
